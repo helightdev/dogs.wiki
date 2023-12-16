@@ -1,1 +1,1 @@
-# https://dogs.helight.dev/
+# [WIKI LINK](https://dogs.helight.dev/)
