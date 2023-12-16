@@ -1,3 +1,3 @@
 Our wiki lives here https://dogs.helight.dev/
 
-Though... Here - grab some cookies 🍪 while your here :)
+Though... Feel free to grab some cookies 🍪 since you're already here :)
