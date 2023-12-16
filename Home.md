@@ -1,1 +1,1 @@
-Wiki: https://helightdev.gitbook.io/dogs
+Wiki: https://dogs.helight.dev/
